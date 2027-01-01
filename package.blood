@@ -1,0 +1,6 @@
+Package {
+ name: "sentinel_core"
+ src: "core"
+ entry: "diff.main"
+ caps: [.Stdio]
+}

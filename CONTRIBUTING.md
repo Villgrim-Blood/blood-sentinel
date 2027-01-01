@@ -1,0 +1,3 @@
+# Contributing
+
+This repository is a release candidate. Keep changes focused on exact reproducible declared facts and predictable fail-closed behavior. New manifest syntax requires a primary compiler source or official guide link, a real pinned-compiler fixture, positive and negative tests, and documentation of the effective-authority distinction. Use synthetic packages without confidential data. Run both supported compiler versions and the native CLI tests before proposing a change. Do not copy third-party implementations. Report security-sensitive findings privately through GitHub private vulnerability reporting as described in SECURITY.md.

@@ -1,0 +1,6 @@
+Package {
+ name: "sample"
+ caps: [.Stdio, .Net]
+ test_caps: []
+ entry: "sample.main"
+}

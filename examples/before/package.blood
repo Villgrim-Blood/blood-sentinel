@@ -1,0 +1,6 @@
+Package {
+ name: "sample"
+ caps: [.Stdio]
+ test_caps: []
+ entry: "sample.main"
+}
